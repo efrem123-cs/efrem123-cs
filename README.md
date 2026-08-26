@@ -14,9 +14,9 @@ I'm a third-year student with an interest in software development, databases, we
 
 🚀 Projects
 
-🎓 University Student Management System
+🎓  Student Management System
 
-A database project developed using SQL to manage university student information and related data.
+A database project developed using SQL to manage student information and related data.
 
 🛒 E-commerce Website
 
