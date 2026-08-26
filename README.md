@@ -1,16 +1,38 @@
-## Hi there 👋
+Hi, I'm Efrem Dejene 👋
 
-<!--
-**efrem123-cs/efrem123-cs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science & Accounting and Finance Student
 
-Here are some ideas to get you started:
+I'm a third-year student with an interest in software development, databases, web development, accounting, and data analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Technical Skills
+
+- 🐍 Python
+- ☕ Java
+- 🗄️ SQL
+- 📊 Microsoft Excel
+- 💾 Database Management
+
+🚀 Projects
+
+🎓 University Student Management System
+
+A database project developed using SQL to manage university student information and related data.
+
+🛒 E-commerce Website
+
+A web development project focused on creating an online shopping website.
+
+📚 Currently Learning
+
+- Python Programming
+- Web Development
+- Database Development
+- Full-Stack Development
+
+🎯 Career Interests
+
+I'm interested in becoming a Full-Stack Developer and building useful software and data-driven applications.
+
+📫 Contact
+
+Feel free to connect with me through GitHub and LinkedIn.
