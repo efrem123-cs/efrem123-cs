@@ -27,7 +27,7 @@ A web development project focused on creating an online shopping website.
 - Python Programming
 - Web Development
 - Database Development
-- Full-Stack Development
+
 
 🎯 Career Interests
 
